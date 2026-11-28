@@ -1,0 +1,7 @@
+# Les dossiers generes par Flutter pour chaque plateforme ne comptent pas dans les langages du depot.
+linux/** linguist-vendored
+windows/** linguist-vendored
+macos/** linguist-vendored
+ios/** linguist-vendored
+android/** linguist-vendored
+web/** linguist-vendored
