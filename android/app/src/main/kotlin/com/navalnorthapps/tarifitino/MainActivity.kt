@@ -1,4 +1,4 @@
-package com.navalnorth.tarifitino
+package com.navalnorthapps.tarifitino
 
 import io.flutter.embedding.android.FlutterActivity
 import io.flutter.embedding.engine.FlutterEngine

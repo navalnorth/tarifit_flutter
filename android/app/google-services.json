@@ -100,6 +100,42 @@
           ]
         }
       }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:938262438862:android:ad26c9e691f534fd9c019f",
+        "android_client_info": {
+          "package_name": "com.navalnorthapps.tarifitino"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "938262438862-jgb2831q8799if1gvsg157gikcsj2apg.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyATTdVujoDoF0FdrGfRlTPL5O2BmVxeBJ8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "938262438862-iqhh2ntdciujnmk05asd7gac1f4n8lon.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "938262438862-qncl1bi56k0uptq05102t5i8893ivt4q.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.tarifitino"
+              }
+            }
+          ]
+        }
+      }
     }
   ],
   "configuration_version": "1"

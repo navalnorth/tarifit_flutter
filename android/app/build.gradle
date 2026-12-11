@@ -12,8 +12,8 @@ if (keystorePropertiesFile.exists()) {
 }
 
 android {
-    namespace = "com.navalnorth.tarifitino"
-    compileSdk = 35
+    namespace = "com.navalnorthapps.tarifitino"
+    compileSdk = 36
     ndkVersion = flutter.ndkVersion
 
     compileOptions {
@@ -26,11 +26,11 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.navalnorth.tarifitino"
+        applicationId = "com.navalnorthapps.tarifitino"
         minSdk = 24
         targetSdk = flutter.targetSdkVersion
-        versionCode = 6
-        versionName = "1.0.5"
+        versionCode = 20
+        versionName = "2.0.0"
     }
 
     signingConfigs {

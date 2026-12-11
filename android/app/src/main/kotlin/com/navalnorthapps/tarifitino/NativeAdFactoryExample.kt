@@ -1,4 +1,4 @@
-package com.navalnorth.tarifitino
+package com.navalnorthapps.tarifitino
 
 import android.view.LayoutInflater
 import android.widget.Button
